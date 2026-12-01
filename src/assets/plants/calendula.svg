@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf6ec" />
+      <stop offset="100%" stop-color="#f8e6cb" />
+    </linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8d5b4c" />
+      <stop offset="65%" stop-color="#a37060" />
+      <stop offset="100%" stop-color="#8d5b4c" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="220" rx="16" fill="url(#bg)" />
+  <ellipse cx="120" cy="198" rx="54" ry="8" fill="rgba(0,0,0,0.10)" />
+  
+    <g stroke="#4f772d" stroke-width="3">
+      <line x1="115" y1="140" x2="92" y2="66"/>
+      <line x1="125" y1="140" x2="146" y2="62"/>
+      <line x1="120" y1="140" x2="120" y2="42"/>
+    </g>
+    
+      <g transform="translate(92,66)">
+        <circle cx="0" cy="0" r="18" fill="#f77f00"/>
+        <circle cx="0" cy="0" r="13" fill="#fcbf49"/>
+        <circle cx="0" cy="0" r="6" fill="#9c4221"/>
+      </g>
+    
+      <g transform="translate(120,42)">
+        <circle cx="0" cy="0" r="18" fill="#f77f00"/>
+        <circle cx="0" cy="0" r="13" fill="#fcbf49"/>
+        <circle cx="0" cy="0" r="6" fill="#9c4221"/>
+      </g>
+    
+      <g transform="translate(146,62)">
+        <circle cx="0" cy="0" r="18" fill="#f77f00"/>
+        <circle cx="0" cy="0" r="13" fill="#fcbf49"/>
+        <circle cx="0" cy="0" r="6" fill="#9c4221"/>
+      </g>
+    
+  
+  <polygon points="82,146 158,146 148,196 92,196" fill="url(#pot)" />
+  <rect x="76" y="138" width="88" height="12" rx="5" fill="#a37060" />
+  <ellipse cx="120" cy="138" rx="40" ry="4" fill="#4b3621" />
+</svg>

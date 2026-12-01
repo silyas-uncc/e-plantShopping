@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7f9eb" />
+      <stop offset="100%" stop-color="#e9f0cd" />
+    </linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#d4a373" />
+      <stop offset="65%" stop-color="#e6b88a" />
+      <stop offset="100%" stop-color="#d4a373" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="220" rx="16" fill="url(#bg)" />
+  <ellipse cx="120" cy="198" rx="54" ry="8" fill="rgba(0,0,0,0.10)" />
+  
+    <line x1="120" y1="140" x2="120" y2="48" stroke="#606c38" stroke-width="3.5"/>
+    <circle cx="94" cy="106" r="16" fill="#8ab17d"/>
+    <circle cx="146" cy="106" r="16" fill="#8ab17d"/>
+    <circle cx="98" cy="74" r="15" fill="#a7c957"/>
+    <circle cx="142" cy="74" r="15" fill="#a7c957"/>
+    <circle cx="120" cy="46" r="15" fill="#b5e48c"/>
+    <circle cx="120" cy="92" r="14" fill="#6a994e"/>
+  
+  <polygon points="82,146 158,146 148,196 92,196" fill="url(#pot)" />
+  <rect x="76" y="138" width="88" height="12" rx="5" fill="#e6b88a" />
+  <ellipse cx="120" cy="138" rx="40" ry="4" fill="#4b3621" />
+</svg>

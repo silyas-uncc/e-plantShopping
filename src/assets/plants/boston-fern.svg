@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff6ea" />
+      <stop offset="100%" stop-color="#dbead2" />
+    </linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9c6644" />
+      <stop offset="65%" stop-color="#b07d56" />
+      <stop offset="100%" stop-color="#9c6644" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="220" rx="16" fill="url(#bg)" />
+  <ellipse cx="120" cy="198" rx="54" ry="8" fill="rgba(0,0,0,0.10)" />
+  
+    <g stroke="#2d6a4f" stroke-width="2.5" fill="none">
+      <path d="M120 140 Q95 85 52 68"/>
+      <path d="M120 140 Q145 85 188 68"/>
+      <path d="M120 140 Q105 70 84 34"/>
+      <path d="M120 140 Q135 70 156 34"/>
+      <path d="M120 140 Q120 75 120 24"/>
+      <path d="M115 140 Q74 112 42 116"/>
+      <path d="M125 140 Q166 112 198 116"/>
+    </g>
+    <g fill="#52b788">
+      <ellipse cx="78" cy="84" rx="10" ry="4" transform="rotate(-25 78 84)"/>
+      <ellipse cx="64" cy="74" rx="9" ry="4" transform="rotate(-20 64 74)"/>
+      <ellipse cx="162" cy="84" rx="10" ry="4" transform="rotate(25 162 84)"/>
+      <ellipse cx="176" cy="74" rx="9" ry="4" transform="rotate(20 176 74)"/>
+      <ellipse cx="98" cy="56" rx="10" ry="4" transform="rotate(-55 98 56)"/>
+      <ellipse cx="142" cy="56" rx="10" ry="4" transform="rotate(55 142 56)"/>
+      <ellipse cx="120" cy="48" rx="11" ry="4"/>
+      <ellipse cx="120" cy="68" rx="13" ry="5"/>
+      <ellipse cx="120" cy="90" rx="14" ry="5"/>
+      <ellipse cx="62" cy="116" rx="10" ry="4"/>
+      <ellipse cx="178" cy="116" rx="10" ry="4"/>
+    </g>
+  
+  <polygon points="82,146 158,146 148,196 92,196" fill="url(#pot)" />
+  <rect x="76" y="138" width="88" height="12" rx="5" fill="#b07d56" />
+  <ellipse cx="120" cy="138" rx="40" ry="4" fill="#4b3621" />
+</svg>

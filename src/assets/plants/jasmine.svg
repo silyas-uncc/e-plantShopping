@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f2f7f2" />
+      <stop offset="100%" stop-color="#e0ece0" />
+    </linearGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6d597a" />
+      <stop offset="65%" stop-color="#836f91" />
+      <stop offset="100%" stop-color="#6d597a" />
+    </linearGradient>
+  </defs>
+  <rect width="240" height="220" rx="16" fill="url(#bg)" />
+  <ellipse cx="120" cy="198" rx="54" ry="8" fill="rgba(0,0,0,0.10)" />
+  
+    <path d="M120 140 Q100 100 84 68 Q115 70 120 140 Z" fill="#2d6a4f"/>
+    <path d="M120 140 Q142 98 158 66 Q128 70 120 140 Z" fill="#40916c"/>
+    <path d="M120 140 Q118 85 120 40" stroke="#2d6a4f" stroke-width="3" fill="none"/>
+    <g transform="translate(92,62)">
+      <circle cx="0" cy="-10" r="6" fill="#fff"/><circle cx="10" cy="-2" r="6" fill="#fff"/><circle cx="6" cy="9" r="6" fill="#fff"/><circle cx="-6" cy="9" r="6" fill="#fff"/><circle cx="-10" cy="-2" r="6" fill="#fff"/>
+      <circle cx="0" cy="0" r="4" fill="#f4d35e"/>
+    </g>
+    <g transform="translate(148,58)">
+      <circle cx="0" cy="-9" r="5.5" fill="#fff"/><circle cx="9" cy="-2" r="5.5" fill="#fff"/><circle cx="5" cy="8" r="5.5" fill="#fff"/><circle cx="-5" cy="8" r="5.5" fill="#fff"/><circle cx="-9" cy="-2" r="5.5" fill="#fff"/>
+      <circle cx="0" cy="0" r="3.5" fill="#f4d35e"/>
+    </g>
+    <g transform="translate(120,38)">
+      <circle cx="0" cy="-10" r="6" fill="#fff"/><circle cx="10" cy="-2" r="6" fill="#fff"/><circle cx="6" cy="9" r="6" fill="#fff"/><circle cx="-6" cy="9" r="6" fill="#fff"/><circle cx="-10" cy="-2" r="6" fill="#fff"/>
+      <circle cx="0" cy="0" r="4" fill="#f4d35e"/>
+    </g>
+  
+  <polygon points="82,146 158,146 148,196 92,196" fill="url(#pot)" />
+  <rect x="76" y="138" width="88" height="12" rx="5" fill="#836f91" />
+  <ellipse cx="120" cy="138" rx="40" ry="4" fill="#4b3621" />
+</svg>

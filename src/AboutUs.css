@@ -1,0 +1,38 @@
+.about-us-container {
+  width: 100%;
+  max-width: 680px;
+  color: #f4f7f2;
+  text-align: left;
+  line-height: 1.7;
+}
+
+.about-us-description {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #d9f2dc;
+}
+
+.about-us-content {
+  font-size: 1rem;
+  margin-bottom: 14px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.about-us-content:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 768px) {
+  .about-us-container {
+    text-align: center;
+  }
+
+  .about-us-description {
+    font-size: 1.1rem;
+  }
+
+  .about-us-content {
+    font-size: 0.95rem;
+  }
+}
